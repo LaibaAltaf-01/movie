@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "MovieVerse",
+    "slug": "movieverse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#080910"
+        }
+      ],
+      "expo-video"
+    ]
+  }
+}
